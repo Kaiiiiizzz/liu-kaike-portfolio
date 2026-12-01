@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ink:#21262b;--blue:#24557d;--line:#ced5d8;--paper:#faf9f5}
+*{box-sizing:border-box}
+html{scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Microsoft YaHei",Arial,sans-serif}
+a{color:var(--blue);text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+nav{position:sticky;z-index:1;top:0;background:var(--paper);border-bottom:1px solid var(--line)}
+nav div,main{width:min(90%,940px);margin:auto}
+nav div,nav span,.row,header{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
+nav div{padding:.8rem 0;font-size:.9rem}
+nav a,header a{text-decoration:none}nav a:hover,header a:hover{text-decoration:underline}
+main{padding:clamp(28px,5vw,64px) 0 64px}
+header{align-items:center;gap:20px;padding-bottom:1rem}
+header img{width:clamp(86px,13vw,116px);height:auto;flex:none;border-right:4px solid var(--blue);padding-right:6px}
+h1{font:600 clamp(2.7rem,6vw,4.1rem)/1.15 "Songti SC",SimSun,serif;letter-spacing:.02em;margin:0 0 .5rem}
+header b{color:var(--blue)}header p{margin:.15rem 0;font-size:.92rem}
+section{margin:2rem 0}h2{color:white;background:var(--blue);font-size:1.06rem;letter-spacing:.06em;padding:.32em .85em;margin:0 0 1rem}
+h3{font-size:1.12rem;margin:.55rem 0}.date,small{color:#535b64;font-size:.9rem}
+p{margin:.5rem 0}ul{padding-left:1.3em;margin:.35rem 0 1.3rem}li{margin:.35rem 0}
+.project,.case{border-bottom:1px solid var(--line);padding:.85rem 0}
+.project a{font:600 clamp(1.05rem,2vw,1.35rem)/1.3 Georgia,serif}
+.project b{color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+.more{font-size:.94rem}.case{display:flex;gap:1.15rem;text-decoration:none;color:inherit;align-items:center}
+.case img{object-fit:cover;flex:none}.case span{color:var(--blue);font-size:.86rem}.case:hover strong{text-decoration:underline}
+@media(max-width:600px){body{font-size:15px}.row:not(.project .row){display:block}.row h3{margin-bottom:0}.project .row{gap:.6rem}.case img{width:62px;height:96px}header p{font-size:.78rem}header{gap:10px}section{margin:1.5rem 0}nav span{gap:.85rem}}
