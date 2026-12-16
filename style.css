@@ -230,3 +230,9 @@ header{min-height:58px;background:#f7f6f1;border-color:#c9c8c3}
 .hall-shots button:hover strong,.hall-shots button:focus-visible strong{text-decoration:underline;text-underline-offset:.2em}
 @media(min-width:1180px){.hall-shots button{grid-template-columns:72px minmax(0,1fr);gap:12px}}
 @media(max-width:680px){.hall-shots button{grid-template-columns:72px 1fr;gap:12px}}
+
+#works .featured-film{grid-column:1/-1}
+@media(min-width:721px){
+  #works .featured-film{grid-template-columns:clamp(165px,18vw,265px) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,58px)}
+  #works .featured-film .film-body{max-width:43rem}
+}

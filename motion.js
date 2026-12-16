@@ -35,7 +35,7 @@ const films = Array.from(document.querySelectorAll(".film"), (card, i) => {
     title.setAttribute("aria-hidden", "true");
     titles.append(title);
   }
-  return {img, title, name, href:card.querySelector(".coverlink").href, score:card.querySelector(".metric strong")};
+  return {img, title, name, href:card.querySelector(".coverlink").href, metricLabel:card.querySelector(".metric span").textContent === "整剧热度" ? "ReelShort 热度" : "整剧累计追剧", score:card.querySelector(".metric strong")};
 });
 const indicators = reader.querySelector(".reader-dots");
 const dots = films.map(({img}, position) => {
@@ -87,6 +87,7 @@ async function selectFilm(next) {
   film.img.alt = film.name + " 官方海报";
   film.img.classList.add("is-current");
   film.title.removeAttribute("aria-hidden");
+  reader.querySelector(".reader-metric span").textContent = film.metricLabel;
   reader.querySelector(".reader-metric strong").replaceChildren(...Array.from(film.score.childNodes, n => n.cloneNode(true)));
   reader.querySelector(".reader-watch").href = film.href;
   dots[index].classList.remove("is-active");
